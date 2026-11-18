@@ -142,10 +142,11 @@ main {
     height: 88px;
     z-index: 100;
     padding: 20px 40px;
-    border: 1px solid #dbdbdb52;
-    background: #ffffff80;
+    /* border: 1px solid #dbdbdb52; */
+    /* background: #ffffff80; */
+
     @media (width <=500px) {
-height: 75px;
+        height: 75px;
     }
 
     .header-inner {
@@ -678,16 +679,17 @@ height: 75px;
     position: relative;
 }
 
-.foryou-shape  {
+.foryou-shape {
     position: absolute;
     right: 20px;
     width: 52%;
     max-width: 1000px;
     opacity: 0.5;
     z-index: -1;
-     @media (width <=500px) {
+
+    @media (width <=500px) {
         width: 95%;
-     }
+    }
 }
 
 .foryou-shape-top {
